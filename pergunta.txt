@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pergunta ❤️</title>
+
+<style>
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+font-family:Arial;
+background:#ffd6de;
+}
+
+h1{
+font-size:35px;
+}
+
+button{
+padding:15px 25px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:10px;
+}
+
+#sim{
+background:#ff4d6d;
+color:white;
+}
+
+#nao{
+background:#444;
+color:white;
+position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Aceita ficar comigo pra sempre? ❤️</h1>
+
+<button id="sim" onclick="aceitou()">SIM ❤️</button>
+<button id="nao" onclick="fugir()">NÃO</button>
+
+<script>
+
+function aceitou(){
+alert("Sabia que você ia dizer SIM ❤️");
+}
+
+function fugir(){
+var x = Math.random()*window.innerWidth;
+var y = Math.random()*window.innerHeight;
+
+document.getElementById("nao").style.left = x+"px";
+document.getElementById("nao").style.top = y+"px";
+}
+
+</script>
+
+</body>
+</html>

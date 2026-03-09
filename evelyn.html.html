@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Evelyn ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+font-family:Arial;
+text-align:center;
+}
+
+.container{
+max-width:500px;
+}
+
+.flower{
+font-size:90px;
+cursor:pointer;
+}
+
+.message{
+margin-top:20px;
+font-size:20px;
+display:none;
+background:white;
+padding:20px;
+border-radius:15px;
+}
+
+.nextBtn{
+margin-top:20px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+display:none;
+}
+
+.playBtn{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<audio id="music">
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="flower" onclick="mostrar()">🌹</div>
+
+<div class="message" id="msg">
+Feliz Dia das Mulheres, meu amor Evelyn ❤️<br><br>
+
+Se o meu coração fosse um programa, você seria a linha de código mais importante dele.<br><br>
+
+Antes de você, meu sistema rodava meio perdido, cheio de bugs e sem saber muito bem qual era a função da vida. Mas quando você apareceu, foi como se alguém tivesse atualizado tudo para a melhor versão.<br><br>
+
+Você é tipo aquela variável que nunca muda de valor: constante, especial e essencial.<br><br>
+
+if (Evelyn == naMinhaVida) {<br>
+&nbsp;&nbsp;vida = "mais feliz";<br>
+&nbsp;&nbsp;coração = "em paz";<br>
+&nbsp;&nbsp;amor++;<br>
+}<br><br>
+
+Obrigado por ser essa mulher incrível, forte, carinhosa e especial.<br>
+Você merece todo amor, respeito e felicidade do mundo.<br><br>
+
+Feliz Dia das Mulheres, minha Evelyn.<br>
+Que nosso código continue rodando junto por muito tempo.
+
+<div class="signature">Com amor,<br>Vitor ❤️</div>
+</div>
+
+<br>
+
+<button class="playBtn" onclick="tocar()">▶ Tocar música</button>
+
+<br>
+
+<button class="nextBtn" id="btn" onclick="proxima()">Avançar ➜</button>
+
+</div>
+
+<!-- SNOOPY DIREITA -->
+<img src="snoopy.gif" style="position:fixed; right:20px; top:40px; width:120px;">
+<img src="snoopy.gif" style="position:fixed; right:20px; top:220px; width:120px;">
+<img src="snoopy.gif" style="position:fixed; right:20px; top:400px; width:120px;">
+
+<!-- SNOOPY ESQUERDA -->
+<img src="snoopy.gif" style="position:fixed; left:20px; top:40px; width:120px;">
+<img src="snoopy.gif" style="position:fixed; left:20px; top:220px; width:120px;">
+<img src="snoopy.gif" style="position:fixed; left:20px; top:400px; width:120px;">
+
+<script>
+
+function mostrar(){
+document.getElementById("msg").style.display="block";
+document.getElementById("btn").style.display="inline-block";
+}
+
+function tocar(){
+var audio=document.getElementById("music");
+audio.volume=0.2;
+audio.play();
+}
+
+function proxima(){
+window.location.href="pergunta.html";
+}
+
+</script>
+
+</body>
+</html>

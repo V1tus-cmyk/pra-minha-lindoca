@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pergunta ❤️</title>
+
+<style>
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+font-family:Arial;
+background:#ffd6de;
+}
+
+h1{
+font-size:35px;
+margin-bottom:30px;
+}
+
+.botoes{
+display:flex;
+gap:20px;
+}
+
+button{
+padding:15px 25px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#sim{
+background:#ff4d6d;
+color:white;
+}
+
+#nao{
+background:#444;
+color:white;
+position:relative;
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Aceita ficar comigo pra sempre? ❤️</h1>
+
+<div class="botoes">
+<button id="sim" onclick="aceitou()">SIM ❤️</button>
+<button id="nao" onclick="fugir()">NÃO</button>
+</div>
+
+<script>
+
+function aceitou(){
+alert("Eu sabia ❤️");
+}
+
+function fugir(){
+
+var botao=document.getElementById("nao");
+
+var x=Math.random()*300-150;
+var y=Math.random()*200-100;
+
+botao.style.transform="translate("+x+"px,"+y+"px)";
+}
+
+</script>
+
+</body>
+</html>
